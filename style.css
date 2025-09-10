@@ -1,0 +1,118 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+  :root{
+      --brand-orange:#ff9900;
+      --text-muted:#6c757d;
+    }
+    .brand h1{
+      font-weight: 800;
+      font-size: clamp(20px, 3vw, 30px);
+      margin: 0;
+      line-height: 1;
+    }
+    .brand h1 span{ color: var(--brand-orange); }
+    .brand p{
+      margin: .1rem 0 0;
+      color: var(--text-muted);
+      font-size: .9rem;
+    }
+
+    .search-wrap .form-control{
+      border-radius: 999px 0 0 999px;
+      padding-inline: 1rem;
+      height: 44px;
+      background: #fff;
+    }
+    .search-wrap .btn-search{
+      border-radius: 0 999px 999px 0;
+      background: var(--brand-orange);
+      color: #fff;
+      height: 44px;
+      padding-inline: 18px;
+      border: 0;
+    }
+    .search-wrap .btn-search:hover{ opacity:.9; }
+
+    .top-right p{
+      color: var(--brand-orange);
+      font-weight: 600;
+      margin: 0;
+      line-height: 1.2;
+      font-size: .95rem;
+    }
+    .icon-badge{
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      background: #fff;
+      border: 1px solid #e9ecef;
+    }
+    .icon-badge .badge{
+      position: absolute;
+      top: -6px; right: -6px;
+      background: var(--brand-orange);
+      color:#fff;
+      border-radius: 999px;
+      font-size: .7rem;
+      padding: 2px 6px;
+    }
+    .cart-text{
+      font-weight:700;
+      margin-left:.4rem;
+      margin-right: .8rem;
+    }
+
+    .header-area{
+      background:#fff;
+      padding-block: .8rem;
+      border-bottom: 1px solid #efefef;
+    }
+
+    @media (max-width: 991.98px){
+      .header-area .row > [class*="col-"]{ margin-bottom: .75rem; }
+      .top-right{ justify-content: space-between; }
+      .cart-text{ margin-right:0; }
+    }
+    .category {
+      background-color: var(--brand-orange);
+    }
+    .menu ul li:hover {
+color: var(--brand-orange);
+    }
+
+    .product-tag .box p{
+      padding: 5px 7px;
+      border: 2px solid #eee;
+      border-radius: 31px;
+      background-color: white;
+      
+    }
+    .product-tag .box p:hover{
+      border: 1px solid var(--brand-orange);
+
+    }
+    
+
+    @media (max-width:750px) {
+      .info {
+        display: none;
+      }
+      .navbar {
+        display: none;
+      }
+      .navbar ul li {
+        display: none;
+      }
+    }
+
+
+    .cards:hover{
+   transform: scale(1.1);
+  transition: all 0.3s ease;
+    }
